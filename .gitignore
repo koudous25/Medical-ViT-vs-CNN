@@ -1,0 +1,50 @@
+
+# Machine Learning Artifacts
+checkpoints/
+*.pth
+*.pt
+
+# Datasets
+data/
+outputs/
+chest_xray/
+data/chest_xray/
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# ML Models
+models/
+*.pkl
+*.joblib
